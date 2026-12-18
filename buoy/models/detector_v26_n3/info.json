@@ -1,0 +1,7 @@
+{
+    "version": 3,
+    "model": "YOLO26 nano",
+    "input_img_size": 640,
+    "date": "11-02-2025",
+    "author": "Codahead@Andrew"
+}

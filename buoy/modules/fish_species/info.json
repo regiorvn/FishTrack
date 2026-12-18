@@ -1,0 +1,18 @@
+{
+    "version": "2.0",
+    "pipeline": "YOLO v26 Detector → FPN ResNet18 Segmentor → DinoV2-224 Classifier",
+    "classifier_model": "DinoV2-224 + ViT Pooling 3 head, subcenter ArcFace (866 classes)",
+    "classifier_version": "classification_model_v0.10.2",
+    "detector_model": "YOLO v26 Nano (TorchScript)",
+    "detector_version": "detector_v26_n3",
+    "segmentor_model": "FPN w/ ResNet18 (img size 416)",
+    "segmentor_version": "segmentator_fpn_res18_416_1",
+    "num_of_class": 866,
+    "embedding_size": 768,
+    "input_image_size": [154, 434],
+    "date": "23-07-2026",
+    "reference": [
+        "https://github.com/fishial/fish-identification",
+        "https://www.fishial.ai/solutions#fish-id"
+    ]
+}

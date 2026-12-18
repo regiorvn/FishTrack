@@ -1,0 +1,5 @@
+flask>=2.3.0
+waitress>=2.1.2
+requests>=2.31.0
+pyserial>=3.5
+cbor2>=5.4.6

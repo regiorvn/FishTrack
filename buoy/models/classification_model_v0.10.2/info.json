@@ -1,0 +1,12 @@
+{
+    "version": 10.2,
+    "num_of_class": 866,
+    "date": "2-04-2026",
+    "author": "Codahead@Andrew",
+    "model": "DinoV2-224 + ViT Pooling 3 head + ArcFace + KNN",
+    "database_size": 0,
+    "samples_per_class": 0,
+    "val_samples": 0,
+    "accuracy_arcface": 0.9223,
+    "image_size": [154, 434]
+}

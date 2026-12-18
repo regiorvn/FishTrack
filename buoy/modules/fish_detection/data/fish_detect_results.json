@@ -1,0 +1,6 @@
+{
+  "Version": 3,
+  "Model": "YOLO26 nano",
+  "Input Img Size": 640,
+  "detections": []
+}

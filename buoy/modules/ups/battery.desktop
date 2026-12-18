@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=FishTrack Battery Monitor
+Comment=UPS HAT Battery Status Tray
+Exec=/home/pi/FishTrack/buoy/modules/ups/battery.sh
+Icon=/home/pi/FishTrack/buoy/modules/ups/images/battery.1.png
+Terminal=false
+MultipleArgs=false
+Type=Application
+Categories=Application;Utility;
+StartupNotify=true

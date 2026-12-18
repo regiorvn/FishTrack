@@ -1,0 +1,16 @@
+{
+  "discovery_interval": 60,
+  "neighbor_timeout": 300,
+  "active_list": [
+    "BUOY-POSEIDON"
+  ],
+  "buoy_metadata": {
+    "BUOY-POSEIDON": {
+      "lat": 13.435,
+      "lon": 121.89,
+      "location_desc": "Central Marinduque Pass",
+      "water_body": "Marine Pass",
+      "max_depth_m": 60
+    }
+  }
+}
